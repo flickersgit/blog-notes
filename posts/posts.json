@@ -1,0 +1,30 @@
+[
+    {
+        "id": "welcome-to-my-blog",
+        "title": "Welcome to My Blog",
+        "date": "2026-02-01",
+        "preview": "A clean, minimal blog inspired by Apple Notes. This is the beginning of something simple and beautiful.",
+        "content": "<p>Welcome to my new blog! I've always loved the simplicity and elegance of Apple Notes, so I decided to create a blog that captures that same feeling.</p><h2>Why Apple Notes?</h2><p>Apple Notes represents everything I love about good design:</p><ul><li>Clean, distraction-free interface</li><li>Beautiful typography</li><li>Focus on content over chrome</li><li>Smooth, natural interactions</li></ul><h2>What to Expect</h2><p>This blog will be a space for my thoughts, ideas, and projects. I'll be writing about design, development, and everything in between.</p><p>Thanks for stopping by!</p>"
+    },
+    {
+        "id": "design-philosophy",
+        "title": "Design Philosophy",
+        "date": "2026-01-28",
+        "preview": "Thoughts on minimalism, simplicity, and why less is often more in design.",
+        "content": "<p>Good design is about making complex things simple, not simple things complex.</p><h2>The Power of Constraints</h2><p>When you limit yourself to the essentials, you're forced to think deeply about what really matters. This blog is a perfect example—no fancy features, no distractions, just words on a page.</p><blockquote>Simplicity is the ultimate sophistication. — Leonardo da Vinci</blockquote><h2>Form Follows Function</h2><p>Every element on this page serves a purpose. The typography is readable. The spacing gives your eyes room to breathe. The colors don't fight for attention.</p><p>This is intentional design at work.</p><h3>Key Principles</h3><ol><li>Start with content</li><li>Remove everything unnecessary</li><li>Polish what remains</li><li>Repeat</li></ol>"
+    },
+    {
+        "id": "building-this-blog",
+        "title": "Building This Blog",
+        "date": "2026-01-25",
+        "preview": "A technical look at how this blog was built with vanilla JavaScript, CSS, and a lot of attention to detail.",
+        "content": "<p>Sometimes the best tools are the simplest ones. This blog is built with just HTML, CSS, and vanilla JavaScript—no frameworks, no build steps, no complexity.</p><h2>Technical Stack</h2><p>Here's what powers this blog:</p><ul><li><strong>HTML5</strong> - Semantic structure</li><li><strong>CSS3</strong> - Custom properties for theming</li><li><strong>Vanilla JavaScript</strong> - Hash-based routing</li><li><strong>JSON</strong> - Simple data storage</li></ul><h2>The Code</h2><p>The routing system uses hash-based navigation, which works perfectly with GitHub Pages:</p><pre><code>navigateToPost(postId) {\n    window.location.hash = `#/post/${postId}`;\n}</code></pre><h2>Deployment</h2><p>Hosted on GitHub Pages, this blog loads instantly and costs nothing to run. Sometimes the old ways are the best ways.</p>"
+    },
+    {
+        "id": "why-write",
+        "title": "Why Write?",
+        "date": "2026-01-20",
+        "preview": "Writing clarifies thinking. Writing builds understanding. Writing creates connection.",
+        "content": "<p>I write to think clearly. I write to understand deeply. I write to connect with others who share my curiosity.</p><h2>Writing as Thinking</h2><p>When you write, you're forced to organize your thoughts. You can't hide behind vague ideas or hand-waving. The words on the page reveal whether you truly understand something.</p><h2>Writing as Learning</h2><p>The best way to learn something is to teach it. Writing is teaching at scale. Every post is an opportunity to deepen my understanding and share what I've learned.</p><h2>Writing as Connection</h2><p>Words create bridges between minds. When you read this, we're connected across space and time. You're seeing the world through my eyes, and I'm grateful for that.</p><p>So I write. Not because I have all the answers, but because I'm curious about the questions.</p>"
+    }
+]
